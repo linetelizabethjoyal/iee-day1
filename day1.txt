@@ -1,4 +1,10 @@
 clone---- clone url --> to add to local computer
 commit -- save changes
 push -- sends local commits to github
+......
+
 ..
+jj
+local
+
+loc
